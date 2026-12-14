@@ -1,0 +1,14 @@
+E:\Socket\WebSocket_ClientServer\Client\bin\Debug\net9.0\Client.exe
+E:\Socket\WebSocket_ClientServer\Client\bin\Debug\net9.0\Client.deps.json
+E:\Socket\WebSocket_ClientServer\Client\bin\Debug\net9.0\Client.runtimeconfig.json
+E:\Socket\WebSocket_ClientServer\Client\bin\Debug\net9.0\Client.dll
+E:\Socket\WebSocket_ClientServer\Client\bin\Debug\net9.0\Client.pdb
+E:\Socket\WebSocket_ClientServer\Client\obj\Debug\net9.0\Client.GeneratedMSBuildEditorConfig.editorconfig
+E:\Socket\WebSocket_ClientServer\Client\obj\Debug\net9.0\Client.AssemblyInfoInputs.cache
+E:\Socket\WebSocket_ClientServer\Client\obj\Debug\net9.0\Client.AssemblyInfo.cs
+E:\Socket\WebSocket_ClientServer\Client\obj\Debug\net9.0\Client.csproj.CoreCompileInputs.cache
+E:\Socket\WebSocket_ClientServer\Client\obj\Debug\net9.0\Client.dll
+E:\Socket\WebSocket_ClientServer\Client\obj\Debug\net9.0\refint\Client.dll
+E:\Socket\WebSocket_ClientServer\Client\obj\Debug\net9.0\Client.pdb
+E:\Socket\WebSocket_ClientServer\Client\obj\Debug\net9.0\Client.genruntimeconfig.cache
+E:\Socket\WebSocket_ClientServer\Client\obj\Debug\net9.0\ref\Client.dll

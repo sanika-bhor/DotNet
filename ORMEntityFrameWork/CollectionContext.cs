@@ -7,7 +7,7 @@ namespace ORMEntityFramework
 
         protected override void OnConfiguring(DbContextOptionsBuilder option)
         {
-            string conn = "server=localhost;port=3306;user=root;password=root123;database=ecommerce";
+            string conn = "server=localhost;port=3306;user=root;password=password;database=ecommerce";
             option.UseMySql(conn,ServerVersion.AutoDetect(conn));
         }
 

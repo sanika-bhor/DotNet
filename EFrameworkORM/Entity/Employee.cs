@@ -20,7 +20,7 @@ namespace EFrameWorkORM.Entity
         public string LastName{get;set;}
 
         [Column("salary")]
-        public double salary{get;set;}
+        public double Salary{get;set;}
 
         [Column("hire_date")]
         public DateTime HireDate{get;set;}
